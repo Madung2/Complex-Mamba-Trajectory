@@ -1,0 +1,19 @@
+[project]
+name = "mamba3-complex-ssm"
+version = "0.1.0"
+description = "Mamba-3 Complex SSM trajectory prediction"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "matplotlib>=3.7.0",
+    "scipy>=1.10.0",
+    "scikit-learn>=1.3.0",
+    "mamba-ssm>=2.0.0",
+    "causal-conv1d>=1.2.0",
+    "tqdm>=4.65.0",
+]
+
+[tool.uv]
+find-links = ["https://download.pytorch.org/whl/cu121"]
